@@ -16,3 +16,10 @@ Never made an open-source contribution before? Wondering how contributions work 
 3. Clone the repository to your local machine using git clone https://github.com/github-username/repository-name.git.
  
 Visit the *Conventions Guide* to help you with **branch naming**, **creating a commit** and **raising pull requests**
+
+
+### Where can I go for help?
+If you need help, you can ask questions on [list any other communication platforms that your project uses].
+
+### What does the Code of Conduct mean for me?
+Our Code of Conduct means that you are responsible for treating everyone on the project with respect and courtesy regardless of their identity. If you are the victim of any inappropriate behaviour or comments as described in our Code of Conduct, we are here for you and will do the best to ensure that the abuser is reprimanded appropriately, per our code.
