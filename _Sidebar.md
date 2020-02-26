@@ -1,10 +1,16 @@
-- [Home](https://github.com/Nyakaru/Mjanja-PoS/wiki)
-- [Contributor Guide](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide)
-  1. [Reporting Bugs](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#reporting-bugs)
-  2. [Improving the documentation](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#improving-the-documentation)
-  3. [Responding to issues](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#responding-to-issues)
-  4. [Small bug fixes](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#small-bug-fixes)
-  5. [Suggesting features](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#suggesting-features)
-  6. [Big pull requests](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#big-pull-requests)
-- [Conventions](https://github.com/Nyakaru/Mjanja-PoS/wiki/Conventions)
-- [Onboarding](https://github.com/Nyakaru/Mjanja-PoS/wiki/Onboarding)
+1. [Home](https://github.com/Nyakaru/Mjanja-PoS/wiki)
+2. [Contributor Guide](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide)
+
+   i.[Reporting Bugs](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#reporting-bugs)
+
+   ii.[Improving the documentation](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#improving-the-documentation)
+ 
+   iii.[Responding to issues](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#responding-to-issues)
+ 
+   iv.[Small bug fixes](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#small-bug-fixes)
+
+   v.[Suggesting features](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#suggesting-features)
+
+   vi.[Big pull requests](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide#big-pull-requests)
+3. [Conventions](https://github.com/Nyakaru/Mjanja-PoS/wiki/Conventions)
+4. [Onboarding](https://github.com/Nyakaru/Mjanja-PoS/wiki/Onboarding)
