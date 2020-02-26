@@ -20,39 +20,6 @@ Branches created should be named using the following format:
 ```
 ft-resources-rest-endpoints-111504508
 ```
-
-### PR Naming
-
-The PR title should be named using the following format:
-
-```
-#[STORY_ID] Story description
-```
-
-**Example**
-
-```
-#111504508 Buildout REST Endpoints for Resources (CRUD)
-```
-
-### PR Description Template (Markdown)
-
-The description of the PR should contain the following headings and corresponding content in Markdown format.
-
-```md
-#### What does this PR do?
-#### Description of Task to be completed?
-#### How should this be manually tested?
-#### Any background context you want to provide?
-#### What are the relevant pivotal tracker stories?
-#### Screenshots (if appropriate)
-#### Questions:
-```
-
-**Example**
-
-![]()
-
 ### Commits
 
 Atomic commits should be made with the format:
@@ -106,7 +73,39 @@ or in a case of multiple issues:
 [Finishes #5438233, #5891837, #4988398]
 ```
 
-## Example
+ **Example**
 
 chore(coveralls):add coveralls yml  
 [Finishes #153742460]
+
+### Pull request
+
+The PR title should be named using the following format:
+
+```
+#[STORY_ID] Story description
+```
+
+**Example**
+
+```
+#111504508 Buildout REST Endpoints for Resources (CRUD)
+```
+
+#### PR Description Template (Markdown)
+
+The description of the PR should contain the following headings and corresponding content in Markdown format.
+
+```md
+#### What does this PR do?
+#### Description of Task to be completed?
+#### How should this be manually tested?
+#### Any background context you want to provide?
+#### What are the relevant pivotal tracker stories?
+#### Screenshots (if appropriate)
+#### Questions:
+```
+
+**Example**
+
+![]()
