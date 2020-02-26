@@ -1,0 +1,1 @@
+Are you new to Mjanja-PoS? Kindly go through the [Contributor Guide](https://github.com/Nyakaru/Mjanja-PoS/wiki/Contributor-Guide).
