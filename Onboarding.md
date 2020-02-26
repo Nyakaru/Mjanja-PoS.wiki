@@ -15,7 +15,7 @@ Never made an open-source contribution before? Wondering how contributions work 
 
 3. Clone the repository to your local machine using git clone https://github.com/github-username/repository-name.git.
  
-Visit the *Conventions Guide* to help you with **branch naming**, **creating a commit** and **raising pull requests**
+Visit the **[Conventions Guide](https://github.com/Nyakaru/Mjanja-PoS/wiki/Conventions)** to help you with **branch naming**, **creating a commit** and **raising pull requests**
 
 
 ### Where can I go for help?
